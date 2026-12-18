@@ -6,7 +6,7 @@
 <title>Sandy Yu · AEDrone</title>
 <meta name="description" content="Sandy Yu's AEDrone project: a drone system that brings a defibrillator to someone in cardiac arrest, plus an Apple Watch companion and two research studies.">
 <meta property="og:title" content="Sandy Yu · AEDrone">
-<meta property="og:description" content="A student-built system that flies a defibrillator to the patient, plus research on drone routing and campus AED coverage.">
+<meta property="og:description" content="A student-built system that flies a defibrillator to the patient, plus research on safer drone routing.">
 <meta property="og:image" content="assets/demo-poster.jpg">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -261,9 +261,9 @@ footer .cta{justify-content:center}
 
     <div class="stats reveal">
       <div class="stat"><b>20</b><span>drop tests from 10 m with a 1.8 kg stand-in AED</span></div>
-      <div class="stat"><b>56<small>s</small></b><span>modelled after-hours time to an AED on campus with one drone base, down from 175 s</span></div>
+      <div class="stat"><b>9.2<small>%</small></b><span>less exposure to wires, poles and trees on a safer route in Shanghai</span></div>
       <div class="stat"><b>4</b><span>pieces built: phone app, backend, flight software, Apple Watch</span></div>
-      <div class="stat"><b>2</b><span>research studies written up as IEEE-format papers</span></div>
+      <div class="stat"><b>1</b><span>app published on the App Store</span></div>
     </div>
   </div>
 </header>
@@ -372,13 +372,13 @@ footer .cta{justify-content:center}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="num">05 · Research</span>
-      <h2>Two studies that go beyond the app.</h2>
-      <p>Building the system raised two harder questions: how a drone should fly safely through a real city, and where a delivery system is actually needed in the first place.</p>
+      <h2>Flying safely through a real city.</h2>
+      <p>Building the system raised a harder question: a straight line is the fastest flight, but is it a safe one?</p>
     </div>
 
     <div class="split" style="align-items:start">
       <div class="reveal">
-        <span class="research-tag">Study A · Drone routing</span>
+        <span class="research-tag">Drone routing</span>
         <h3 style="font-size:30px">Teaching the drone to avoid wires and trees</h3>
         <p class="muted" style="margin-top:14px">A straight line is the shortest flight, but city streets are full of power lines, poles and tree canopy. This study pulls street-level panoramas along the route, uses computer vision to score each spot for hazards, and plans a path that trades a little extra distance for much less exposure.</p>
         <div class="kpis">
@@ -394,40 +394,6 @@ footer .cta{justify-content:center}
       </div>
     </div>
 
-    <hr style="border:0;border-top:1px solid var(--line);margin:80px 0">
-
-    <div class="reveal" style="max-width:760px">
-      <span class="research-tag">Study B · Campus AED coverage</span>
-      <h3 style="font-size:30px">How fast can an AED reach any spot on her own campus?</h3>
-      <p class="muted" style="margin-top:14px">Sandy adapted a city-scale method from a 2026 public-health paper to her school's 11.6-hectare campus. Working from the school's official AED map and floor plans, she mapped all 10 AEDs and built a walking model on a 5-metre grid that accounts for corridors, doors and stairs instead of straight-line distance. She then modelled the two ways an AED actually arrives, a nurse carrying it or a bystander fetching it, hour by hour as buildings lock, and checked the model against walks timed on site.</p>
-    </div>
-
-    <div class="campus-findings">
-      <div class="card finding reveal"><div class="pct g">71 s</div><h3>School day</h3><p>Average time for an AED to reach a patient; 89% of campus is within 2 minutes.</p></div>
-      <div class="card finding reveal"><div class="pct a">175 s</div><h3>After 20:00 and weekends</h3><p>As buildings lock, their AEDs lock with them. Only 1 of 10 can be opened, and just 32% of campus is within 2 minutes.</p></div>
-      <div class="card finding reveal"><div class="pct g">56 s</div><h3>With one drone base (modelled)</h3><p>After 20:00, all of campus is within 2 minutes. Assumes 45 s to dispatch, take off and release; not yet flown.</p></div>
-    </div>
-
-    <figure class="fig reveal" style="margin-top:32px"><div class="plate pad"><img src="assets/campus-drone-after20.png" alt="Two campus maps after 20:00: mostly red today, all green with one drone base" loading="lazy"></div><figcaption><strong>After 20:00, today vs one drone base</strong>Colours show seconds until an AED reaches a patient. The drone result is a model, not a measured flight.</figcaption></figure>
-
-    <div class="reveal" style="margin-top:56px;max-width:760px">
-      <h3 style="font-size:26px">What she recommended: no new AEDs</h3>
-      <p class="muted" style="margin-top:12px">Sandy's December proposal to the school's Health Office made seven recommendations to speed up AED response. None of them involves buying another AED. Three examples:</p>
-    </div>
-    <div class="suggest">
-      <div class="card reveal"><span class="tag">One cabinet each</span><h3>Move locked AEDs outside</h3><p>Outdoor cabinets for the pool and cafeteria AEDs keep them available after their buildings lock. The evening average drops from 89 to 75 seconds.</p></div>
-      <div class="card reveal"><span class="tag">Relocation only</span><h3>An AED for the Black Box</h3><p>Moving one of two AEDs that sit 10–20 m apart to the busy Black Box theatre cuts its wait from about 136 seconds to 16.</p></div>
-      <div class="card reveal"><span class="tag">Small cost</span><h3>Phones in busy rooms</h3><p>An emergency phone and contact card in the PAC theatre and the library Hub Room, so calling for help takes seconds.</p></div>
-    </div>
-
-    <blockquote class="callout reveal" style="margin-left:0;margin-right:0">
-      "A delivery system is judged by the minutes it saves against the alternatives, so those alternatives have to be measured properly rather than assumed."
-      <cite>From Sandy's report to the school</cite>
-    </blockquote>
-
-    <div class="cta reveal" style="margin-top:28px">
-      <a class="btn primary" href="https://sahagun.github.io/sas-aed-map/" target="_blank" rel="noopener">Explore the interactive campus map ↗</a>
-    </div>
   </div>
 </section>
 
@@ -445,9 +411,6 @@ footer .cta{justify-content:center}
       <li class="reveal"><time>Jun 2026</time><div><h3>First research paper</h3><p>Wrote up the system design, backed by 20 published sources.</p></div></li>
       <li class="reveal"><time>Jul 2026</time><div><h3>Apple Watch app and smarter routing</h3><p>Built the watch companion with live heart-rate monitoring, and ran the street-imagery routing study in the US and Shanghai.</p></div></li>
       <li class="reveal"><time>Aug 2026</time><div><h3>IEEE-format paper</h3><p>Expanded the research into a full conference-style paper covering the watch app.</p></div></li>
-      <li class="reveal"><time>Sep–Oct 2026</time><div><h3>Campus AED study</h3><p>Digitised her school's site plan, then mapped all 10 AEDs from the official map once the school shared it.</p></div></li>
-      <li class="reveal"><time>Nov 2026</time><div><h3>Findings for the school</h3><p>Used the school's answers on building access and nurse hours to update the study, then wrote up her findings and no-cost suggestions for the Health Office.</p></div></li>
-      <li class="reveal"><time>Dec 2026</time><div><h3>Formal proposal and the drone model</h3><p>Sent the school seven recommendations for faster AED response, and modelled what one drone base would add after hours.</p></div></li>
     </ol>
   </div>
 </section>
@@ -456,12 +419,11 @@ footer .cta{justify-content:center}
   <div class="wrap">
     <img src="assets/logo.png" alt="" width="64" height="64" style="margin:0 auto 22px;border-radius:16px">
     <h2>Every minute counts.</h2>
-    <p class="muted" style="font-size:18px;max-width:34em;margin:0 auto">AEDrone shows what one student can build when she takes a real problem seriously, from the code to the research to the conversation with her own school.</p>
+    <p class="muted" style="font-size:18px;max-width:34em;margin:0 auto">AEDrone shows what one student can build when she takes a real problem seriously, from the code to the hardware to the research.</p>
     <div class="cta">
       <a class="btn primary" href="https://apps.apple.com/us/app/aedrone/id6761315735" target="_blank" rel="noopener">Download AEDrone</a>
-      <a class="btn" href="https://sahagun.github.io/sas-aed-map/" target="_blank" rel="noopener">Campus AED map</a>
     </div>
-    <p class="fine">AEDrone is a student research project. Drone delivery times have not yet been measured in real flights. The campus results are modelled from school data and timed walks, and are not medical advice.</p>
+    <p class="fine">AEDrone is a student research project. Drone delivery times have not yet been measured in real flights. Nothing on this page is medical advice.</p>
   </div>
 </footer>
 
